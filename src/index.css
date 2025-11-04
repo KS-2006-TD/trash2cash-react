@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* custom */
+:root {
+  --accent: #0aa16f;
+  --muted: #6b7280;
+}
+body { @apply bg-gradient-to-b from-slate-50 to-slate-100 text-slate-900; font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; }
+.header { @apply flex items-center gap-4 p-4 sticky top-0 z-10 bg-transparent; }
+.logo { @apply w-12 h-12 rounded-xl flex items-center justify-center font-bold text-white; background: linear-gradient(135deg,#11c784,#0aa16f); }
+.container { @apply max-w-6xl mx-auto p-6; }
+.card { @apply bg-white rounded-2xl shadow-md p-6 mb-6; }
+.kpi { @apply rounded-xl p-6 text-white font-semibold; }
+.big-cta { @apply fixed right-6 top-24 bg-green-500 text-white px-4 py-2 rounded-full shadow-lg; }
+.center-empty { @apply flex items-center justify-center h-40 text-gray-400 flex-col; }
+.profile-circle { @apply w-10 h-10 rounded-full flex items-center justify-center text-white font-semibold; background: linear-gradient(90deg,#0aa16f,#21c388); }
